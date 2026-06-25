@@ -165,8 +165,6 @@ python -m benchmark --target artist_service
 | **WriteBackBatch** | 638.10 μs | 778.80 μs | ~5.5 sec | ~10.0 sec | 1.00 |
 | **WriteThrough** | 1702.70 μs | 2138.80 μs | 1.5 ms | 3.5 ms | 1.00 |
 
-*(Note: Large microsecond values for staleness have been converted to milliseconds (ms) and seconds (sec) for readability).*
-
 ### Interpretation
 
 * **The Latency/Consistency Trade-off**: As expected, **WriteThrough** guarantees near-instant consistency (lowest staleness at 1.5ms) but heavily penalizes the application's write path, resulting in the slowest response times (~1.7ms p50). 
