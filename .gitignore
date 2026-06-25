@@ -1,7 +1,7 @@
 _ignore/
 chinook-database/
 *__pycache__/
-.venv/
+.vscode/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
